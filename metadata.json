@@ -1,0 +1,5 @@
+{
+  "name": "AI Fashion Try-On",
+  "description": "Ứng dụng thử đồ ảo sử dụng Google Gemini AI. Tải ảnh của bạn lên và chọn trang phục để xem trước phong cách mới với độ chân thực cao.",
+  "requestFramePermissions": []
+}
